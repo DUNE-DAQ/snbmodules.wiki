@@ -3,21 +3,21 @@ Welcome to the snbmodules wiki!
 
 This library uses external libraries such as Bittorent or Rclone that need to be intalled.
 
-1. Clone the this repo into sourcecode and add the library name to the dbt-build-order.cmake
+1. Clone this repo into the sourcecode/ directory and add the library name to the dbt-build-order.cmake
 
 2. Source the environment and install external libraries
 
 3. Add to env.sh file the export of the libraries and source again
 
-4. Configure the test environment
+4. Build and Configure the test environment
 
-5. Build and enjoy~
+5. Start new transfers and enjoy~
 
 # TODO
 
-- Have default values for parameters
+- Have default values for parameters (for now every parameters are mandatory)
 - See important parameters for RClone
-- Script for json generation
+- Script for configuration generation
 - Auto start RClone HTTP server on source client (Uploader)
     - For now, we can start the server with rclone serve, see [Install local server section](#run-local-server)
 
