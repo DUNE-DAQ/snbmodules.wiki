@@ -1,3 +1,4 @@
+# SNBmodules
 Welcome to the snbmodules wiki!
 
 This library uses external libraries such as Bittorent or Rclone that need to be intalled.
@@ -19,6 +20,8 @@ This library uses external libraries such as Bittorent or Rclone that need to be
 - Script for json generation
 - Auto start RClone HTTP server on source client (Uploader)
     - For now, we can start the server with rclone serve, see [Install local server section](#run-local-server)
+
+# Wiki
 
 Please follow the wiki pages for detailed instructions and informations about:
 - Installation
