@@ -24,6 +24,6 @@ This library uses external libraries such as Bittorent or Rclone that need to be
 # Wiki
 
 Please follow the wiki pages for detailed instructions and informations about:
-- Installation
-- Configuration
-- Transfers
+- [Installation](https://github.com/DUNE-DAQ/snbmodules/wiki/Installation)
+- [Configuration](https://github.com/DUNE-DAQ/snbmodules/wiki/Configuration)
+- [Transfers](https://github.com/DUNE-DAQ/snbmodules/wiki/Transfers)
