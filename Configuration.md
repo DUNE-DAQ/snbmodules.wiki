@@ -7,6 +7,14 @@ The configuration folder contain differents files:
 - init.json : link applications to data/snbmodulesX_init.json files. Initialize connections and declare modules to start in the application (every application have his own snbmodulesX_init.json file). see [Init file section for more information.](<#Init file>)
 - conf.json : link applications to data/snbmodulesX_conf.json files. Contain the configuration and options of each modules (Clients and Bookkeeper), see [Conf file section for more information.](<#Conf file>)
 
+Once the configuration folder is setup, you can start the environment:
+
+```
+nanorc sourcecode/snbmodules/snbconfig/ snb
+boot
+conf
+start 1
+```
 
 # Boot file
 Add the apps/package in the booting configuration. One should exist for every host starting a client or a bookkeeper.
