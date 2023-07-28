@@ -5,6 +5,27 @@ Once you have successfully setup the full environment, it's now time to move fil
 
 ## Special note Rclone http server
 
+It is recommended to use RCLONE with http protocol. For allow transfer to happen, you need to initialize the http server on you Uploader Client with this command:
+
+```
+./rclone serve http / --addr localhost:8080 --buffer-size '0' --no-modtime --transfers 200 -v --multi-thread-cutoff=50G --multi-thread-streams=16
+```
+
+## Create and execute commands
+
+Once the nanorc is booted, initialized and started, you can start sending commands. You can find a bash script to create and execute commands more simply in [./sourcecode/snbmodules/snbconfig/commands/command_generator.sh](https://github.com/DUNE-DAQ/snbmodules/blob/leo-initial-merge/snbconfig/commands/command_generator.sh) or you can see detailed information in the [Custom commands](#Custom commands) section.
+
+## Log files
+
+You can monitor your transfers via the bookkeeper.log file that show currents transfers and information about status.
+There is also bookkeeper_line.csv file that record parsable data of transfers.
+
+These files are created in the Bookkeeper configuration : "bookkeeper_log_path".
+
+## Example full setup
+![image](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/5894e2e9-680e-4d66-9264-c9e802d515e2)
+You can see nanorc with started application in the top left corner, the bookkeeper log file in the top right corner, the rclone http server in the bottom left corner and the command generator tool in the bottom right corner.
+
 ## Custom commands
 ### Bookkeeper
 
@@ -65,11 +86,6 @@ Once you have successfully setup the full environment, it's now time to move fil
                 - "checksum": bool (default:true) Check sum of the file once downloaded (or on flight)
     - "match": string (mandatory) The match must be equal to src parameter.
 
-        
-        - "rate_limit" : Integer, .
-
-<details>
-  <summary>Show example Code</summary>
 
 ```
 {
@@ -119,14 +135,11 @@ Once you have successfully setup the full environment, it's now time to move fil
 }
 ```
 
-</details>
 
 - Start transfer
 
 Simply indicate the name of the transfer to apply the command to with "transfer_id" parameter and the Uploader client in the "match" option.
 
-<details>
-  <summary>Show example Code</summary>
 
 ```
 {
@@ -145,12 +158,7 @@ Simply indicate the name of the transfer to apply the command to with "transfer_
 }
 ```
 
-</details>
-
 - Pause transfer
-
-<details>
-  <summary>Show example Code</summary>
 
 ```
 {
@@ -169,12 +177,9 @@ Simply indicate the name of the transfer to apply the command to with "transfer_
 }
 ```
 
-</details>
 
 - Resume transfer
 
-<details>
-  <summary>Show example Code</summary>
 
 ```
 {
@@ -193,12 +198,9 @@ Simply indicate the name of the transfer to apply the command to with "transfer_
 }
 ```
 
-</details>
 
 - Cancel transfer
 
-<details>
-  <summary>Show example Code</summary>
 
 ```
 {
@@ -216,5 +218,3 @@ Simply indicate the name of the transfer to apply the command to with "transfer_
     "id": "cancel-transfer"
 }
 ```
-
-</details>
