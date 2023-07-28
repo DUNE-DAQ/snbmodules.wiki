@@ -9,11 +9,11 @@ It is recommended to use RCLONE with http protocol. For allow transfer to happen
 
 ```
 in the previously installed rclone/rclone-v1.63.1-linux-amd64 library :
-./rclone serve http / --addr localhost:8080 --buffer-size '0' --no-modtime --transfers 200 -v --multi-thread-cutoff=50G --multi-thread-streams=16
+./rclone serve http / --addr IP_OF_UPLOADER_CLIENT:8080 --buffer-size '0' --no-modtime --transfers 200 -v --multi-thread-cutoff=50G --multi-thread-streams=16
 ```
 
 notes : 
-- you can select the IP:PORT here and you need to open this port to TCP connections.
+- you can select the PORT here and you need to open this port to TCP connections, the IP must be identical with Uploader IP.
 - The default shared path '/' is not mandatory and you will need to modify the "root_folder" parameter of rclone new transfer accordingly.
 
 ## Create and execute commands
