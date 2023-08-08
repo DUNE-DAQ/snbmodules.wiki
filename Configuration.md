@@ -128,7 +128,7 @@ Important note : every snbmodulesX_conf.json files must contain **every connecti
 
 ## Client params
 - "client_ip" : string format IPV4:PORT (mandatory) The IP address used by the client, you can precise the interface used here
-- "work_dir" : string (default:"") Directory where the client is gonna watch for files to share with Bookkeeper and where files are Downloaded by default (uploaded files don't have to be in here)
+- "work_dir" : string (default:"./") Directory where the client is gonna watch for files to share with Bookkeeper and where files are Downloaded by default (uploaded files don't have to be in here)
 
 ## Global params
 - "connection_prefix" : string (default:"snbmodules") prefix of the connections name, for the plugin to find others connections
