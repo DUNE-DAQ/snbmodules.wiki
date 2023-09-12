@@ -81,22 +81,22 @@ You can see nanorc with started application in the top left corner, the bookkeep
             - SCP
             - BITTORRENT
             - RCLONE
-        - "protocol_args" : json (optional/mandatory) Json of parameters for the protocol, they change depending of the protocol
+        - "protocol_args" : JSON (optional/mandatory) JSON of parameters for the protocol, they change depending on the protocol
             - SCP params
                 - "user" : String (mandatory) Name of the username to use for the transfer
-                - "use_password" : bool (default:false) Request password to the user (only for stand alone application)
-            - BITTORRENT params
-                - "port": int (mandatory) Listening port of the bittorent client
+                - "use_password" : bool (default:false) Request password to the user (only for stand-alone application)
+            - BITTORRENT parameters
+                - "port": int (mandatory) Listening port of the BitTorrent client
                 - "rate_limit": int (default:-1) rate limit of the transfer in bytes/second, -1 for unlimited 
-            - RCLONE params
+            - RCLONE parameters
                 - "protocol": string (default:"http") RClone param to select protocol used, supported : "http", "sftp"
                 - "user": string (mandatory for sftp only) username if using sftp
                 - "rate_limit": string (default:"off") Rate limiter for the transfer, for 1 GiB put "1GiB" and "off" for unlimited
-                - "port": int (default:8080) Port of the HTTP server in the source Client (Uploader) if using http
-                - "refresh_rate": int (default:5) Seconds before RClone request transfer informations of transfering files
+                - "port": int (default:8080) Port of the HTTP server in the source Client (Uploader) if using HTTP
+                - "refresh_rate": int (default:5) Seconds before RClone request transfer information of transferring files
                 - "simult_transfers": int (default:200) Number of allowed concurrent connection for a transfer
-                - "transfer_threads": int (default:1) Number of threads that will write the file per file transfered
-                - "checkers_threads": int (default:2) Number of threads that will Hash and check the file per file transfered
+                - "transfer_threads": int (default:1) Number of threads that will write the file per file transferred
+                - "checkers_threads": int (default:2) Number of threads that will Hash and check the file per file transferred
                 - "chunk_size": string (default:"8GiB") Chunk to split each file, this will create a new connection for each chunk
                 - "buffer_size": string  (default:"0") Buffer size allocated, for 1 GiB put "1GiB"
                 - "use_mmap": bool (default:false) Use memory map
