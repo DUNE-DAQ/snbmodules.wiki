@@ -43,8 +43,11 @@ These files are created in the Bookkeeper configuration : "bookkeeper_log_path".
 ![image](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/5894e2e9-680e-4d66-9264-c9e802d515e2)
 You can see nanorc with started application in the top left corner, the bookkeeper log file in the top right corner, the rclone http server in the bottom left corner and the command generator tool in the bottom right corner.
 
-![nanorc](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/9cb180dd-a66a-4dbb-9df8-a5ac6efaf93c) | ![bookkeeper_log](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/d88c8586-3974-4a28-b94a-b54df194c468)
-![http_server](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/fab7dbbf-96ee-4ce2-9fac-355f65f23aaa) | ![command_generator](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/5d051251-c7bb-481a-bda7-5bebc4f8417b)
+![nanorc](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/9cb180dd-a66a-4dbb-9df8-a5ac6efaf93c)  |  ![bookkeeper_log](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/d88c8586-3974-4a28-b94a-b54df194c468)
+:-------------------------:|:-------------------------:
+![http_server](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/fab7dbbf-96ee-4ce2-9fac-355f65f23aaa)  |  ![command_generator](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/5d051251-c7bb-481a-bda7-5bebc4f8417b)
+
+
 
 ## Custom commands
 ### Bookkeeper
