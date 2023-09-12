@@ -2,6 +2,13 @@
 
 Once you have successfully setup the full environment, it's now time to move files around !
 
+## Nomenclature
+
+* Bookkeeper : Monitor every transfers
+* Transfer metadata : Contain file and transfer information
+* TransferClient : Client containing sessions exchanging files
+* Group metadata : Contain multiple Transfer metadata uploaded by the same host
+
 SNBmodules - General flow             |  SNBmodules - User interaction RClone http
 :-------------------------:|:-------------------------:
 ![SNBmodules - General flow](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/2f7b2595-f7d5-4cf2-88fb-c537846653af)  |  ![User interaction](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/a5d7a0b0-54e7-4ddf-b364-de2045593278)
