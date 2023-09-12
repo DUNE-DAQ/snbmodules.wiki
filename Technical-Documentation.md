@@ -1,9 +1,7 @@
-<img width="700" align="left" alt="SNB Sataflow design graph" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/4f24e6bb-6b6a-4cd7-a396-ae017018dc94">
-
 # SNBmodules
 150 TB in the underground after 100 seconds of recording, how to chip them out under the different SNB dataflow challenges ?
 
-<br clear="left"/>
+<p align="center"><img width="700" alt="SNB Sataflow design graph" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/4f24e6bb-6b6a-4cd7-a396-ae017018dc94"></p>
 
 # Requirements \:
 * Speed
