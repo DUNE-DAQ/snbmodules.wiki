@@ -1,6 +1,6 @@
 <p align="center"><img width="700" alt="SNB Sataflow design graph" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/4f24e6bb-6b6a-4cd7-a396-ae017018dc94"></p>
 
-150 TB in the underground, how to chip them out under different SNB dataflow challenges ?
+150 TB in the underground after 100 seconds of recording, how to chip them out under the different SNB dataflow challenges ?
 
 # Requirements \:
 * Speed
@@ -59,7 +59,7 @@ To update
 
 # Integration
 
-Integration tests
-* snb_1node_system_quick_test.py : one full Node (readout record 1 second -> RAW -> localhost transfer (with RClone sftp) with background trigger)
+## Integration tests
+* snb_1node_system_quick_test.py : one full Node (readout record 1 second ⇾ RAW ⇾ localhost transfer (with RClone SFTP) with background trigger)
 * More to come : 2 Nodes file transfer
 * More to come : Multi nodes and files
