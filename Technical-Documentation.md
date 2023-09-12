@@ -40,7 +40,7 @@ SNBmodules - Client Use Case diagram             |  SNBmodules - Bookkeeper Use 
 To update
 
 # Implementation
-<img width="500" align="right" alt="SNBmodules - General Communication" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/8154a88c-8924-44c2-895f-4302bc48ddb6">
+<img width="500" align="right" alt="SNBmodules - General Communication" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/de277347-2929-44ae-9bdd-d3775d0b211f">
 
 * Notification system
   * Using Connectivity Service library (IOManager)
