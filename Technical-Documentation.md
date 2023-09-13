@@ -61,6 +61,14 @@ To update
 # Integration
 
 ## Integration tests
+
+daqconf modifications
+
+* snbmodules_gen.py
+* snbmodulesgen.jsonnet
+
+Implemented integration tests
+
 * snb_1node_system_quick_test.py : one full Node (readout record 1 second ⇾ RAW ⇾ localhost transfer (with RClone SFTP) with background trigger)
 * More to come : 2 Nodes file transfer
 * More to come : Multi nodes and files
