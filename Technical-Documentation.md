@@ -1,4 +1,10 @@
 # SNBmodules
+
+Doxygen's generation (with docs/Doxygen the doxygen configuration file in snbmodules) :
+```
+doxygen -g docs/Doxygen
+```
+
 Here is an example design choice for the Supernova Burst dataflow (SNB). In this context, 150 TB of data over 100 seconds of recording will be in the underground. How to chip them out under the different SNB dataflow challenges ?
 
 <p align="center"><img width="700" alt="SNB Sataflow design graph" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/4f24e6bb-6b6a-4cd7-a396-ae017018dc94"></p>
