@@ -1,10 +1,11 @@
 # SNBmodules
-150 TB in the underground after 100 seconds of recording, how to chip them out under the different SNB dataflow challenges ?
+Here is an example design choice for the Supernova Burst dataflow (SNB). In this context, 150 TB of data over 100 seconds of recording will be in the underground. How to chip them out under the different SNB dataflow challenges ?
 
 <p align="center"><img width="700" alt="SNB Sataflow design graph" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/4f24e6bb-6b6a-4cd7-a396-ae017018dc94"></p>
 
-# Requirements \:
-* Speed
+# Requirements 
+to respect timings of the different scenario of the data taking mode :
+* Speed and scalability
 * Fully controllable transfers
 * Get transfer information
 * Modularity, can use multiple transfer implementation
@@ -22,14 +23,44 @@ Transfer requirements
 
 
 ## My Design choices
-* Client control and initiate transfers
-* Can be modified !
-* Client
-  * Downloader Session
-  * Uploader Session
+* Client started on each node can create
+  * Downloader Session (to receive files)
+  * Uploader Session (to send files)
 * Bookkeeper
-  * Track metadata
   * Visual interface
+  * Track files transfer metadata
+    * File full path
+    * Hash
+    * Bytes size
+    * Bytes transfered
+    * Actual Transmission speed
+    * Status
+      * PREPARING
+      * ERROR
+      * SUCCESS_UPLOAD
+      * SUCCESS_DOWNLOAD
+      * FINISHED
+      * CANCELLED
+      * PAUSED
+      * WAITING
+      * CHECKING
+      * HASHING
+      * UPLOADING
+      * DOWNLOADING
+    * Source client
+    * Destination client
+    * Error code if any
+    * Start time of transfer
+    * End time of transfer
+    * Duration of transfer (useful if ongoing)
+    * Group transfer ID
+* Uploaders Clients control and initiate transfers that can be on any implemented protocol
+  * dummy (debug purposes)
+  * SCP (testing purposes)
+  * BITTORRENT
+  * RCLONE
+
+* Can be modified !
 
 SNBmodules - Client Use Case diagram             |  SNBmodules - Bookkeeper Use Case diagram
 :-------------------------:|:-------------------------:
@@ -55,20 +86,26 @@ To update
     * RClone : HTTP protocol, one to one with multiple connections
   * Parameters parsed on transmission
 * Control aspects
-  * Commands
+  * Expert Commands send to Uploader client
   * Graphic Interface
 
 # Integration
 
 ## Integration tests
 
-daqconf modifications
+daqconf modifications available in [ljoly/snbmodules-config branch in daqconf](https://github.com/DUNE-DAQ/daqconf/tree/ljoly/snbmodules-config)
 
 * snbmodules_gen.py
 * snbmodulesgen.jsonnet
 
 Implemented integration tests
 
-* snb_1node_system_quick_test.py : one full Node (readout record 1 second ⇾ RAW ⇾ localhost transfer (with RClone SFTP) with background trigger)
-* More to come : 2 Nodes file transfer
-* More to come : Multi nodes and files
+Run with
+```
+pytest -s 'test_name.py'
+```
+
+* snbmodules/integtest/snb_1node_system_quick_test.py : one full Node (readout record 1 second ⇾ RAW ⇾ localhost transfer (with RClone SFTP) with background trigger)
+  * Using raw_file_check.py utility functions to test integrity of RAW binary files transfered locally
+  * Using transfer_check.py utility functions to test errors and check transfers in the Bookkeeper log file
+* System test for multinode testing in the [daq-systemtest](https://github.com/DUNE-DAQ/daq-systemtest)
