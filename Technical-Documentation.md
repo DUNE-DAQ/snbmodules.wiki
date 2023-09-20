@@ -68,7 +68,8 @@ SNBmodules - Client Use Case diagram             |  SNBmodules - Bookkeeper Use 
 
 
 ## Activity Diagrams
-To update
+![initiate_connection](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/7d93428b-1bcf-4c1b-a84f-fb0cd94091c8)
+
 
 # Implementation
 <img width="500" align="right" alt="SNBmodules - General Communication" src="https://github.com/DUNE-DAQ/snbmodules/assets/31961987/de277347-2929-44ae-9bdd-d3775d0b211f">
