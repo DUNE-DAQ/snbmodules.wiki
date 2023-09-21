@@ -2,7 +2,7 @@
 
 Doxygen's generation (with docs/Doxyfile the doxygen configuration file in snbmodules) :
 ```
-doxygen -g docs/Doxyfile
+doxygen docs/Doxyfile
 ```
 
 Here is an example design choice for the Supernova Burst dataflow (SNB). In this context, 150 TB of data over 100 seconds of recording will be in the underground. How to chip them out under the different SNB dataflow challenges ?
