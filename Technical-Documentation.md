@@ -112,7 +112,18 @@ Run with
 pytest -s 'test_name.py'
 ```
 
-* snbmodules/integtest/snb_1node_system_quick_test.py : one full Node (readout record 1 second ⇾ RAW ⇾ localhost transfer (with RClone SFTP) with background trigger)
-  * Using raw_file_check.py utility functions to test integrity of RAW binary files transfered locally
-  * Using transfer_check.py utility functions to test errors and check transfers in the Bookkeeper log file
-* System test for multinode testing in the [daq-systemtest](https://github.com/DUNE-DAQ/daq-systemtest)
+* snbmodules/integtest/snb_1node_1app_system_quick_test.py : one full Node with readout and raw recording activated. Here, one snbmodules application start multiple clients on the same host. Useful for tests purposes. 
+* snbmodules/integtest/snb_1node_multiapp_system_quick_test.py : Same as before, but all clients are started in a different nanorc application.
+
+The integration tests uses python check scripts and commands :
+* Using raw_file_check.py utility functions to test integrity of RAW binary files transferred locally
+* Using transfer_check.py utility functions to test errors and check transfers in the Bookkeeper log file
+* record-cmd.json : Expert command asking the readout application to record during 1 second
+* new-RClone-transfer.json : Initiate a new transfer using RClone protocol (SFTP for test purposes, but can be changed : careful BitTorrent only support transfer to different IP addresses). The list of files and destination clients is automatically filled up by the integration tests.
+* start-transfer.json : Simply send the start transfer command.
+
+## Systems tests for multi node testing
+
+Available in [daq-systemtest](https://github.com/DUNE-DAQ/daq-systemtest/tree/ljoly/snbmodules_systems_tests/config/snbmodules_systems)
+Different configuration files with different setup.
+The standard idea is that each host have one client startup and the bookkeeper is started somewhere else. You can refer to the scale configuration [large_scale_system_with_snbmodules.json](https://github.com/DUNE-DAQ/daq-systemtest/blob/ljoly/snbmodules_systems_tests/config/scale_tests/large_scale_system_with_snbmodules.json) to see a standard configuration.
