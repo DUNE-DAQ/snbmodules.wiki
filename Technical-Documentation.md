@@ -76,6 +76,7 @@ SNBmodules - Client Use Case diagram             |  SNBmodules - Bookkeeper Use 
 ## Activity Diagrams
 ![initiate_connection](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/7d93428b-1bcf-4c1b-a84f-fb0cd94091c8)
 ![Start Transfer](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/70bd0fca-9b26-4c32-a0ba-9e03d57ee421)
+![pause-transfer](https://github.com/DUNE-DAQ/snbmodules/assets/31961987/62188ab8-2c83-4831-b175-9aa30f2488e3)
 
 
 # Implementation
